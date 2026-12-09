@@ -3,9 +3,7 @@
   "extends": [
     "config:best-practices",
     "security:openssf-scorecard",
-    ":enableVulnerabilityAlerts",
-    ":automergeStableNonMajor",
-    ":automergeDigest"
+    ":enableVulnerabilityAlerts"
   ],
   "gitIgnoredAuthors": [
     "github-actions[bot]@users.noreply.github.com"
